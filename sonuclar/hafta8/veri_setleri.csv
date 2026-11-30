@@ -1,0 +1,8 @@
+model,RAVDESS_yuzde,CREMA-D_yuzde,fark_yuzde_puan
+SVM (RBF),49.76,53.12,-3.36
+CNN,69.31,65.17,4.14
+CNN-LSTM,67.71,65.71,2.0
+SVM-w2v (tek_en_iyi),77.08,69.4,7.68
+SVM-w2v (tum_ort),77.32,71.07,6.25
+SVM-w2v (orta_ort),78.21,70.03,8.17
+SVM-w2v (en_iyi_3),77.96,70.18,7.78

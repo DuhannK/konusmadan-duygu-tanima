@@ -1,0 +1,211 @@
+model,gercek,tahmin,adet,gercek_sinif_toplami,yuzde
+SVM (RBF),angry,happy,197,1463,13.47
+SVM (RBF),angry,sad,13,1463,0.89
+SVM (RBF),angry,fear,60,1463,4.1
+SVM (RBF),angry,disgust,128,1463,8.75
+SVM (RBF),angry,neutral,54,1463,3.69
+SVM (RBF),happy,angry,235,1463,16.06
+SVM (RBF),happy,sad,58,1463,3.96
+SVM (RBF),happy,fear,180,1463,12.3
+SVM (RBF),happy,disgust,131,1463,8.95
+SVM (RBF),happy,neutral,111,1463,7.59
+SVM (RBF),sad,angry,23,1463,1.57
+SVM (RBF),sad,happy,64,1463,4.37
+SVM (RBF),sad,fear,162,1463,11.07
+SVM (RBF),sad,disgust,148,1463,10.12
+SVM (RBF),sad,neutral,242,1463,16.54
+SVM (RBF),fear,angry,112,1463,7.66
+SVM (RBF),fear,happy,201,1463,13.74
+SVM (RBF),fear,sad,338,1463,23.1
+SVM (RBF),fear,disgust,77,1463,5.26
+SVM (RBF),fear,neutral,108,1463,7.38
+SVM (RBF),disgust,angry,177,1463,12.1
+SVM (RBF),disgust,happy,171,1463,11.69
+SVM (RBF),disgust,sad,244,1463,16.68
+SVM (RBF),disgust,fear,86,1463,5.88
+SVM (RBF),disgust,neutral,175,1463,11.96
+SVM (RBF),neutral,angry,34,1375,2.47
+SVM (RBF),neutral,happy,119,1375,8.65
+SVM (RBF),neutral,sad,212,1375,15.42
+SVM (RBF),neutral,fear,81,1375,5.89
+SVM (RBF),neutral,disgust,175,1375,12.73
+CNN,angry,happy,135,1463,9.23
+CNN,angry,sad,10,1463,0.68
+CNN,angry,fear,51,1463,3.49
+CNN,angry,disgust,119,1463,8.13
+CNN,angry,neutral,37,1463,2.53
+CNN,happy,angry,146,1463,9.98
+CNN,happy,sad,38,1463,2.6
+CNN,happy,fear,194,1463,13.26
+CNN,happy,disgust,71,1463,4.85
+CNN,happy,neutral,83,1463,5.67
+CNN,sad,angry,18,1463,1.23
+CNN,sad,happy,43,1463,2.94
+CNN,sad,fear,247,1463,16.88
+CNN,sad,disgust,109,1463,7.45
+CNN,sad,neutral,199,1463,13.6
+CNN,fear,angry,75,1463,5.13
+CNN,fear,happy,129,1463,8.82
+CNN,fear,sad,227,1463,15.52
+CNN,fear,disgust,65,1463,4.44
+CNN,fear,neutral,70,1463,4.78
+CNN,disgust,angry,143,1463,9.77
+CNN,disgust,happy,95,1463,6.49
+CNN,disgust,sad,154,1463,10.53
+CNN,disgust,fear,112,1463,7.66
+CNN,disgust,neutral,94,1463,6.43
+CNN,neutral,angry,20,1375,1.45
+CNN,neutral,happy,69,1375,5.02
+CNN,neutral,sad,124,1375,9.02
+CNN,neutral,fear,50,1375,3.64
+CNN,neutral,disgust,48,1375,3.49
+CNN-LSTM,angry,happy,124,1463,8.48
+CNN-LSTM,angry,sad,13,1463,0.89
+CNN-LSTM,angry,fear,48,1463,3.28
+CNN-LSTM,angry,disgust,126,1463,8.61
+CNN-LSTM,angry,neutral,28,1463,1.91
+CNN-LSTM,happy,angry,149,1463,10.18
+CNN-LSTM,happy,sad,39,1463,2.67
+CNN-LSTM,happy,fear,201,1463,13.74
+CNN-LSTM,happy,disgust,93,1463,6.36
+CNN-LSTM,happy,neutral,82,1463,5.6
+CNN-LSTM,sad,angry,23,1463,1.57
+CNN-LSTM,sad,happy,43,1463,2.94
+CNN-LSTM,sad,fear,222,1463,15.17
+CNN-LSTM,sad,disgust,136,1463,9.3
+CNN-LSTM,sad,neutral,169,1463,11.55
+CNN-LSTM,fear,angry,58,1463,3.96
+CNN-LSTM,fear,happy,110,1463,7.52
+CNN-LSTM,fear,sad,251,1463,17.16
+CNN-LSTM,fear,disgust,76,1463,5.19
+CNN-LSTM,fear,neutral,67,1463,4.58
+CNN-LSTM,disgust,angry,147,1463,10.05
+CNN-LSTM,disgust,happy,58,1463,3.96
+CNN-LSTM,disgust,sad,156,1463,10.66
+CNN-LSTM,disgust,fear,106,1463,7.25
+CNN-LSTM,disgust,neutral,70,1463,4.78
+CNN-LSTM,neutral,angry,30,1375,2.18
+CNN-LSTM,neutral,happy,65,1375,4.73
+CNN-LSTM,neutral,sad,156,1375,11.35
+CNN-LSTM,neutral,fear,47,1375,3.42
+CNN-LSTM,neutral,disgust,62,1375,4.51
+SVM-w2v (tek_en_iyi),angry,happy,84,1463,5.74
+SVM-w2v (tek_en_iyi),angry,sad,9,1463,0.62
+SVM-w2v (tek_en_iyi),angry,fear,25,1463,1.71
+SVM-w2v (tek_en_iyi),angry,disgust,91,1463,6.22
+SVM-w2v (tek_en_iyi),angry,neutral,39,1463,2.67
+SVM-w2v (tek_en_iyi),happy,angry,94,1463,6.43
+SVM-w2v (tek_en_iyi),happy,sad,53,1463,3.62
+SVM-w2v (tek_en_iyi),happy,fear,132,1463,9.02
+SVM-w2v (tek_en_iyi),happy,disgust,91,1463,6.22
+SVM-w2v (tek_en_iyi),happy,neutral,101,1463,6.9
+SVM-w2v (tek_en_iyi),sad,angry,12,1463,0.82
+SVM-w2v (tek_en_iyi),sad,happy,35,1463,2.39
+SVM-w2v (tek_en_iyi),sad,fear,134,1463,9.16
+SVM-w2v (tek_en_iyi),sad,disgust,143,1463,9.77
+SVM-w2v (tek_en_iyi),sad,neutral,188,1463,12.85
+SVM-w2v (tek_en_iyi),fear,angry,56,1463,3.83
+SVM-w2v (tek_en_iyi),fear,happy,129,1463,8.82
+SVM-w2v (tek_en_iyi),fear,sad,276,1463,18.87
+SVM-w2v (tek_en_iyi),fear,disgust,71,1463,4.85
+SVM-w2v (tek_en_iyi),fear,neutral,50,1463,3.42
+SVM-w2v (tek_en_iyi),disgust,angry,110,1463,7.52
+SVM-w2v (tek_en_iyi),disgust,happy,72,1463,4.92
+SVM-w2v (tek_en_iyi),disgust,sad,190,1463,12.99
+SVM-w2v (tek_en_iyi),disgust,fear,76,1463,5.19
+SVM-w2v (tek_en_iyi),disgust,neutral,57,1463,3.9
+SVM-w2v (tek_en_iyi),neutral,angry,14,1375,1.02
+SVM-w2v (tek_en_iyi),neutral,happy,43,1375,3.13
+SVM-w2v (tek_en_iyi),neutral,sad,118,1375,8.58
+SVM-w2v (tek_en_iyi),neutral,fear,28,1375,2.04
+SVM-w2v (tek_en_iyi),neutral,disgust,42,1375,3.05
+SVM-w2v (tum_ort),angry,happy,82,1463,5.6
+SVM-w2v (tum_ort),angry,sad,6,1463,0.41
+SVM-w2v (tum_ort),angry,fear,30,1463,2.05
+SVM-w2v (tum_ort),angry,disgust,96,1463,6.56
+SVM-w2v (tum_ort),angry,neutral,30,1463,2.05
+SVM-w2v (tum_ort),happy,angry,109,1463,7.45
+SVM-w2v (tum_ort),happy,sad,55,1463,3.76
+SVM-w2v (tum_ort),happy,fear,119,1463,8.13
+SVM-w2v (tum_ort),happy,disgust,57,1463,3.9
+SVM-w2v (tum_ort),happy,neutral,72,1463,4.92
+SVM-w2v (tum_ort),sad,angry,13,1463,0.89
+SVM-w2v (tum_ort),sad,happy,46,1463,3.14
+SVM-w2v (tum_ort),sad,fear,155,1463,10.59
+SVM-w2v (tum_ort),sad,disgust,136,1463,9.3
+SVM-w2v (tum_ort),sad,neutral,139,1463,9.5
+SVM-w2v (tum_ort),fear,angry,55,1463,3.76
+SVM-w2v (tum_ort),fear,happy,113,1463,7.72
+SVM-w2v (tum_ort),fear,sad,264,1463,18.05
+SVM-w2v (tum_ort),fear,disgust,61,1463,4.17
+SVM-w2v (tum_ort),fear,neutral,37,1463,2.53
+SVM-w2v (tum_ort),disgust,angry,111,1463,7.59
+SVM-w2v (tum_ort),disgust,happy,63,1463,4.31
+SVM-w2v (tum_ort),disgust,sad,176,1463,12.03
+SVM-w2v (tum_ort),disgust,fear,95,1463,6.49
+SVM-w2v (tum_ort),disgust,neutral,39,1463,2.67
+SVM-w2v (tum_ort),neutral,angry,17,1375,1.24
+SVM-w2v (tum_ort),neutral,happy,57,1375,4.15
+SVM-w2v (tum_ort),neutral,sad,141,1375,10.25
+SVM-w2v (tum_ort),neutral,fear,31,1375,2.25
+SVM-w2v (tum_ort),neutral,disgust,31,1375,2.25
+SVM-w2v (orta_ort),angry,happy,82,1463,5.6
+SVM-w2v (orta_ort),angry,sad,9,1463,0.62
+SVM-w2v (orta_ort),angry,fear,31,1463,2.12
+SVM-w2v (orta_ort),angry,disgust,86,1463,5.88
+SVM-w2v (orta_ort),angry,neutral,39,1463,2.67
+SVM-w2v (orta_ort),happy,angry,104,1463,7.11
+SVM-w2v (orta_ort),happy,sad,53,1463,3.62
+SVM-w2v (orta_ort),happy,fear,124,1463,8.48
+SVM-w2v (orta_ort),happy,disgust,76,1463,5.19
+SVM-w2v (orta_ort),happy,neutral,113,1463,7.72
+SVM-w2v (orta_ort),sad,angry,18,1463,1.23
+SVM-w2v (orta_ort),sad,happy,38,1463,2.6
+SVM-w2v (orta_ort),sad,fear,119,1463,8.13
+SVM-w2v (orta_ort),sad,disgust,135,1463,9.23
+SVM-w2v (orta_ort),sad,neutral,157,1463,10.73
+SVM-w2v (orta_ort),fear,angry,59,1463,4.03
+SVM-w2v (orta_ort),fear,happy,108,1463,7.38
+SVM-w2v (orta_ort),fear,sad,296,1463,20.23
+SVM-w2v (orta_ort),fear,disgust,64,1463,4.37
+SVM-w2v (orta_ort),fear,neutral,42,1463,2.87
+SVM-w2v (orta_ort),disgust,angry,118,1463,8.07
+SVM-w2v (orta_ort),disgust,happy,64,1463,4.37
+SVM-w2v (orta_ort),disgust,sad,188,1463,12.85
+SVM-w2v (orta_ort),disgust,fear,95,1463,6.49
+SVM-w2v (orta_ort),disgust,neutral,49,1463,3.35
+SVM-w2v (orta_ort),neutral,angry,15,1375,1.09
+SVM-w2v (orta_ort),neutral,happy,36,1375,2.62
+SVM-w2v (orta_ort),neutral,sad,121,1375,8.8
+SVM-w2v (orta_ort),neutral,fear,29,1375,2.11
+SVM-w2v (orta_ort),neutral,disgust,34,1375,2.47
+SVM-w2v (en_iyi_3),angry,happy,74,1463,5.06
+SVM-w2v (en_iyi_3),angry,sad,8,1463,0.55
+SVM-w2v (en_iyi_3),angry,fear,28,1463,1.91
+SVM-w2v (en_iyi_3),angry,disgust,83,1463,5.67
+SVM-w2v (en_iyi_3),angry,neutral,40,1463,2.73
+SVM-w2v (en_iyi_3),happy,angry,105,1463,7.18
+SVM-w2v (en_iyi_3),happy,sad,57,1463,3.9
+SVM-w2v (en_iyi_3),happy,fear,129,1463,8.82
+SVM-w2v (en_iyi_3),happy,disgust,79,1463,5.4
+SVM-w2v (en_iyi_3),happy,neutral,103,1463,7.04
+SVM-w2v (en_iyi_3),sad,angry,15,1463,1.03
+SVM-w2v (en_iyi_3),sad,happy,38,1463,2.6
+SVM-w2v (en_iyi_3),sad,fear,120,1463,8.2
+SVM-w2v (en_iyi_3),sad,disgust,137,1463,9.36
+SVM-w2v (en_iyi_3),sad,neutral,175,1463,11.96
+SVM-w2v (en_iyi_3),fear,angry,58,1463,3.96
+SVM-w2v (en_iyi_3),fear,happy,115,1463,7.86
+SVM-w2v (en_iyi_3),fear,sad,290,1463,19.82
+SVM-w2v (en_iyi_3),fear,disgust,67,1463,4.58
+SVM-w2v (en_iyi_3),fear,neutral,40,1463,2.73
+SVM-w2v (en_iyi_3),disgust,angry,110,1463,7.52
+SVM-w2v (en_iyi_3),disgust,happy,66,1463,4.51
+SVM-w2v (en_iyi_3),disgust,sad,181,1463,12.37
+SVM-w2v (en_iyi_3),disgust,fear,100,1463,6.84
+SVM-w2v (en_iyi_3),disgust,neutral,49,1463,3.35
+SVM-w2v (en_iyi_3),neutral,angry,12,1375,0.87
+SVM-w2v (en_iyi_3),neutral,happy,40,1375,2.91
+SVM-w2v (en_iyi_3),neutral,sad,118,1375,8.58
+SVM-w2v (en_iyi_3),neutral,fear,27,1375,1.96
+SVM-w2v (en_iyi_3),neutral,disgust,30,1375,2.18
