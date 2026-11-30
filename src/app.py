@@ -29,6 +29,7 @@ import numpy as np
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).parent))
+from demo_input import read_input
 from preprocess import load_and_clean, fix_length, SR, N_SAMPLES, TRIM_DB  # noqa: E402
 
 # ----------------------------------------------------------------------------- sabitler
@@ -126,7 +127,7 @@ def load_audio(raw_bytes, suffix=".wav"):
         f.flush()
         y_fixed, extras = load_and_clean(f.name)            # eğitimle birebir aynı ön işleme
         y, _ = librosa.load(f.name, sr=SR, mono=True)
-    if y_fixed is None:
+    if y_fixed is None or not np.any(y) or not np.isfinite(y).all():
         return None, None, None
     y, _ = librosa.effects.trim(y, top_db=TRIM_DB)
     y = (y / max(np.max(np.abs(y)), 1e-8)).astype(np.float32)
@@ -283,18 +284,7 @@ def main():
         st.caption("En iyi model wav2vec 2.0 gömmeleri + SVM: birleşik test ≈ %70 doğruluk.")
 
     # --- giriş
-    tab1, tab2 = st.tabs(["📁 Dosya yükle", "🎤 Mikrofon"])
-    raw, suffix = None, ".wav"
-    with tab1:
-        up = st.file_uploader("Ses dosyası (wav, mp3, ogg, flac, m4a)",
-                              type=["wav", "mp3", "ogg", "flac", "m4a"])
-        if up is not None:
-            raw, suffix = up.getvalue(), Path(up.name).suffix or ".wav"
-    with tab2:
-        rec = st.audio_input("Kaydetmek için tıklayın, 2–5 sn konuşun")
-        if rec is not None:
-            raw = rec.getvalue()
-
+    raw, suffix = read_input(st)
     if raw is None:
         st.write("👈 Soldan bir model seçin, sonra bir kayıt yükleyin ya da mikrofonla kaydedin.")
         return
@@ -349,4 +339,5 @@ def main():
         st.pyplot(logmel_fig(y_full))
 
 
-main()
+if __name__ == "__main__":
+    main()
